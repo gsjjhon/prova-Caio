@@ -1,7 +1,33 @@
+h2{
+    background-color: rgb(0, 75, 214);
+    text-align: right;
+    border-style:groove
+}
+
 h1{
-    background-color: aqua;
+    background-color: rgb(0, 75, 214);
     text-align: center;
+    border-style:groove
 }
 img{
-    margin-left: 30px;
+margin-left: 30px;
+width: 600px;
+}
+
+.texto {
+    text-align: center;
+    width: 900px;
+    margin-left: 220px;
+    font-size: 23px;
+    
+}
+body{
+    text-shadow: black;
+    color: white;
+    background-image: url(thumb-1920-640767.jpg)   
+}
+
+footer{
+color: white;
+font-size: 20px;
 }
